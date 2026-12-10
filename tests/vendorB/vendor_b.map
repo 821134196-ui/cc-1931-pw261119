@@ -1,0 +1,2 @@
+GLIBC_2.2.5 { global: memset; vendor_b_ticks; local: *; };
+GLIBC_2.14 { global: memcpy; } GLIBC_2.2.5;
